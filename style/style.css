@@ -1,0 +1,22 @@
+input{
+    border: solid 2px black;
+    border-radius: 10px;
+    background-color: rgb(69, 69, 69);
+    color: azure;
+    margin-right: 10px;
+    margin-bottom: 20px;
+     font-family: "Vazirmatn", sans-serif;
+  font-optical-sizing: auto;
+ 
+}
+body{
+    
+ 
+    background-color: rgb(35, 111, 126);
+direction: rtl;
+border: solid 2px black;
+border-radius: 5px;
+width: 200px;
+height: 350px;
+margin-right: 50px;
+}
